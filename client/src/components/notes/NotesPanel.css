@@ -1,0 +1,116 @@
+.notes-panel { display: flex; flex-direction: column; gap: 12px; }
+
+.notes-panel-header { display: flex; justify-content: flex-end; }
+
+.add-note-form {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.add-note-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.note-type-tabs { display: flex; gap: 6px; }
+
+.note-type-tab {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  text-transform: capitalize;
+  transition: all 0.15s;
+}
+
+.note-type-tab:hover { color: var(--text-primary); }
+.note-type-tab.active { color: var(--accent); border-color: var(--accent); background: var(--accent-dim); }
+
+.note-form-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+
+.notes-list { display: flex; flex-direction: column; gap: 10px; }
+
+.note-item {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.note-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.note-type {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--accent);
+  text-transform: capitalize;
+  background: var(--accent-dim);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.note-date { font-size: 11px; color: var(--text-muted); margin-left: auto; }
+
+.note-delete { color: var(--text-muted); padding: 4px; }
+.note-delete:hover { color: var(--red); }
+
+.note-content { font-size: 13px; color: var(--text-secondary); line-height: 1.6; white-space: pre-wrap; }
+
+.note-media { max-width: 100%; border-radius: 6px; margin-top: 4px; }
+.note-audio { width: 100%; margin-top: 4px; }
+.note-video { max-width: 100%; border-radius: 6px; margin-top: 4px; }
+
+.note-title-display {
+  font-size: 13px;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+.note-color-picker {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.notes-filter {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.color-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  flex-shrink: 0;
+}
+
+.color-dot:hover { transform: scale(1.2); }
+.color-dot.active { transform: scale(1.15); outline: 2px solid white; outline-offset: 2px; }
+
+.notes-panel-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}

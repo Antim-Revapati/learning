@@ -1,0 +1,13 @@
+.cs-page { max-width: 1000px; }
+.cs-intro { margin-bottom: 24px; }
+.cs-intro h3 { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+.cs-intro p { font-size: 13px; color: var(--text-secondary); line-height: 1.7; }
+.cs-topics-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.cs-topic-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; cursor: pointer; transition: all 0.15s; display: flex; flex-direction: column; gap: 10px; }
+.cs-topic-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 4px 16px rgba(0,0,0,0.2); }
+.cs-topic-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+.cs-topic-card h3 { font-size: 16px; font-weight: 700; }
+.cs-topic-card p { font-size: 13px; color: var(--text-muted); line-height: 1.5; flex: 1; }
+.cs-topic-footer { display: flex; align-items: center; gap: 10px; }
+.cs-count { font-size: 12px; font-weight: 600; white-space: nowrap; }
+@media (max-width: 768px) { .cs-topics-grid { grid-template-columns: 1fr !important; } }

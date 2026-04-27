@@ -1,0 +1,41 @@
+.study-plan-page { max-width: 900px; }
+
+.recommendations-section { margin-bottom: 24px; }
+.recommendations-section > h2 { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 600; margin-bottom: 16px; }
+
+.rec-card { margin-bottom: 12px; }
+.rec-card-header { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.rec-card-header h3 { font-size: 14px; font-weight: 600; flex: 1; }
+.rec-note { font-size: 12px; color: var(--text-muted); margin-bottom: 10px; }
+
+.rec-problems { display: flex; flex-direction: column; gap: 6px; }
+.rec-problem { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; cursor: pointer; transition: all 0.15s; font-size: 13px; }
+.rec-problem:hover { border-color: var(--accent); background: var(--accent-dim); }
+.rec-topic { font-size: 11px; color: var(--text-muted); margin-left: auto; }
+
+.generate-plan { margin-bottom: 20px; }
+.generate-plan-header { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.generate-plan-header h2 { font-size: 15px; font-weight: 600; }
+.plan-form { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 16px; }
+
+.plan-output h3 { font-size: 15px; font-weight: 600; margin: 20px 0 12px; }
+
+.plan-summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+.plan-stat { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.plan-stat-val { font-size: 22px; font-weight: 800; color: var(--accent); }
+.plan-stat-label { font-size: 11px; color: var(--text-muted); }
+
+.plan-days { display: flex; flex-direction: column; gap: 10px; }
+.plan-day { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.plan-day-header { display: flex; align-items: center; gap: 12px; padding: 10px 14px; background: var(--bg-secondary); }
+.plan-day-num { font-size: 12px; font-weight: 700; color: var(--accent); }
+.plan-day-date { font-size: 12px; color: var(--text-muted); }
+.plan-day-problems { display: flex; flex-direction: column; }
+.plan-problem { display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-top: 1px solid var(--border); cursor: pointer; font-size: 13px; transition: background 0.1s; }
+.plan-problem:hover { background: var(--bg-hover); }
+.plan-topic { font-size: 11px; color: var(--text-muted); margin-left: auto; }
+
+@media (max-width: 768px) {
+  .plan-form { grid-template-columns: 1fr !important; }
+  .plan-summary { grid-template-columns: repeat(2, 1fr) !important; }
+}

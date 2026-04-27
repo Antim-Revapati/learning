@@ -1,0 +1,16 @@
+.sql-page { max-width: 900px; }
+.sql-intro { margin-bottom: 20px; }
+.sql-intro h3 { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+.sql-intro p { font-size: 13px; color: var(--text-secondary); line-height: 1.7; }
+.sql-filters { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+.sql-filter { padding: 5px 14px; border: 1px solid var(--border); border-radius: 20px; font-size: 13px; color: var(--text-secondary); background: transparent; cursor: pointer; transition: all 0.15s; }
+.sql-filter:hover { border-color: var(--accent); color: var(--accent); }
+.sql-filter.active { background: var(--accent-dim); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.sql-list { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.sql-row { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--border); cursor: pointer; transition: background 0.1s; }
+.sql-row:last-child { border-bottom: none; }
+.sql-row:hover { background: var(--bg-hover); }
+.sql-num { font-size: 13px; color: var(--text-muted); width: 24px; text-align: right; flex-shrink: 0; }
+.sql-info { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.sql-title { font-size: 14px; font-weight: 500; }
+.sql-tags { display: flex; gap: 4px; flex-wrap: wrap; }

@@ -1,0 +1,93 @@
+.revision-page { max-width: 800px; }
+
+.telegram-setup { margin-bottom: 24px; }
+
+.telegram-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.telegram-header h2 { font-size: 15px; font-weight: 600; }
+
+.telegram-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.telegram-input-row { display: flex; gap: 10px; margin-bottom: 10px; }
+
+.telegram-note {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.revision-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.revision-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  transition: border-color 0.2s;
+}
+
+.revision-card:hover { border-color: var(--accent); }
+
+.revision-card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--accent-dim);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.revision-card h3 { font-size: 15px; font-weight: 600; }
+.revision-card p { font-size: 13px; color: var(--text-secondary); }
+
+.revision-info h3 { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+.revision-info p { font-size: 13px; color: var(--text-secondary); line-height: 1.7; }
+
+.revision-summary {
+  margin-bottom: 24px;
+}
+
+.revision-summary-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.revision-summary-header h3 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.revision-summary-text {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  white-space: pre-wrap;
+  font-family: inherit;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 12px;
+}

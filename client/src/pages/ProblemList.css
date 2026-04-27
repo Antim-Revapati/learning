@@ -1,0 +1,102 @@
+.problem-list-page { max-width: 1100px; }
+
+.back-btn { margin-bottom: 8px; padding-left: 0; }
+
+.topic-stats { display: flex; align-items: center; }
+
+.stat-badge {
+  padding: 6px 14px;
+  background: var(--accent-dim);
+  color: var(--accent);
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.problems-table {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.problems-table-header {
+  display: grid;
+  grid-template-columns: 50px 1fr 90px 200px 180px 40px;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.problem-row {
+  display: grid;
+  grid-template-columns: 50px 1fr 90px 200px 180px 40px;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.problem-row:last-child { border-bottom: none; }
+.problem-row:hover { background: var(--bg-hover); }
+
+.problem-status { position: relative; display: flex; align-items: center; }
+
+.status-dropdown { position: relative; cursor: pointer; }
+
+.status-dropdown:hover .status-menu { display: flex; }
+
+.status-menu {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 24px;
+  left: 0;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  z-index: 50;
+  min-width: 130px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.status-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-transform: capitalize;
+  transition: background 0.1s;
+}
+
+.status-option:hover { background: var(--bg-hover); color: var(--text-primary); }
+.status-option.active { color: var(--accent); }
+
+.problem-title {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.problem-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+
+.btn-icon {
+  padding: 6px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

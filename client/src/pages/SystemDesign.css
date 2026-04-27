@@ -1,0 +1,15 @@
+.sd-page { max-width: 900px; }
+.sd-overall { font-size: 14px; font-weight: 600; color: var(--accent); background: var(--accent-dim); padding: 8px 16px; border-radius: 20px; }
+.sd-intro { margin-bottom: 24px; }
+.sd-intro h3 { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+.sd-intro p { font-size: 13px; color: var(--text-secondary); line-height: 1.7; }
+.sd-topics { display: flex; flex-direction: column; gap: 10px; }
+.sd-topic-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 16px; cursor: pointer; transition: all 0.15s; display: flex; flex-direction: column; gap: 12px; }
+.sd-topic-card:hover { border-color: var(--accent); transform: translateX(4px); }
+.sd-topic-header { display: flex; align-items: flex-start; gap: 12px; }
+.sd-topic-icon { width: 36px; height: 36px; border-radius: 8px; background: var(--accent-dim); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.sd-topic-info { flex: 1; }
+.sd-topic-info h3 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+.sd-topic-info p { font-size: 12px; color: var(--text-muted); }
+.sd-topic-footer { display: flex; align-items: center; gap: 12px; }
+.sd-count { font-size: 12px; color: var(--text-muted); white-space: nowrap; }

@@ -1,0 +1,13 @@
+.lld-page { max-width: 900px; }
+.lld-intro { margin-bottom: 24px; }
+.lld-intro h3 { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+.lld-intro p { font-size: 13px; color: var(--text-secondary); line-height: 1.7; }
+.lld-topics { display: flex; flex-direction: column; gap: 10px; }
+.lld-topic-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 16px; cursor: pointer; transition: all 0.15s; display: flex; flex-direction: column; gap: 12px; }
+.lld-topic-card:hover { border-color: var(--accent); transform: translateX(4px); }
+.lld-topic-header { display: flex; align-items: flex-start; gap: 12px; }
+.lld-topic-icon { width: 36px; height: 36px; border-radius: 8px; background: var(--accent-dim); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.lld-topic-info { flex: 1; }
+.lld-topic-info h3 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+.lld-topic-info p { font-size: 12px; color: var(--text-muted); }
+.lld-topic-footer { display: flex; align-items: center; gap: 12px; }

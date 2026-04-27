@@ -1,0 +1,159 @@
+.solution-editor {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* ── Toolbar ── */
+.se-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-secondary);
+}
+
+.se-title-area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.se-title-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.se-edit-title {
+  opacity: 0;
+  transition: opacity 0.15s;
+  color: var(--text-muted);
+  padding: 3px;
+}
+
+.se-toolbar:hover .se-edit-title { opacity: 1; }
+
+.se-title-input {
+  flex: 1;
+  border: none;
+  border-bottom: 1px solid var(--accent);
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  padding: 2px 0;
+  outline: none;
+}
+
+.se-actions { display: flex; gap: 6px; align-items: center; flex-shrink: 0; }
+
+/* ── Meta row ── */
+.se-meta {
+  display: flex;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-tertiary);
+}
+.se-meta input { flex: 1; font-size: 12px; padding: 6px 10px; }
+
+/* ── Add tooltip form ── */
+.add-tooltip-form {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-tertiary);
+}
+.add-tooltip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.tooltip-fields { display: flex; gap: 8px; }
+.tooltip-fields input { flex: 1; font-size: 12px; }
+.tooltip-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+
+/* ── Tooltips bar ── */
+.tooltips-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-secondary);
+  overflow: visible;
+  position: relative;
+  z-index: 10;
+}
+
+/* ── Tooltip marker (click to open) ── */
+.tooltip-marker-wrap { position: relative; display: inline-block; }
+
+.tooltip-marker {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: var(--accent-dim);
+  color: var(--accent);
+  font-size: 11px;
+  cursor: pointer;
+  border: 1px solid var(--accent-dim);
+  transition: all 0.15s;
+  user-select: none;
+}
+.tooltip-marker:hover,
+.tooltip-marker.active { border-color: var(--accent); background: var(--accent); color: #000; }
+
+/* ── Tooltip panel (stays open) ── */
+.tooltip-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 300px;
+  max-width: 420px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-hover);
+  border-radius: 8px;
+  padding: 12px;
+  z-index: 9999;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.6);
+}
+.tooltip-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.tooltip-panel-actions { display: flex; gap: 4px; }
+.tooltip-panel-note {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+.tooltip-edit-body { display: flex; flex-direction: column; gap: 8px; }
+.tooltip-edit-body input { width: 100%; font-size: 12px; }
+.tooltip-edit-body textarea { font-size: 13px; }
+
+/* ── Editor ── */
+.editor-wrapper { flex: 1; min-height: 0; overflow: hidden; }
+
+.btn-danger { color: var(--red); }
+.btn-danger:hover { background: var(--red-dim); }

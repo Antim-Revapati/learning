@@ -1,0 +1,120 @@
+.pattern-page { max-width: 1000px; }
+
+.pattern-overall-stat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-dim);
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+.pattern-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.pattern-progress {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.session-score { color: var(--accent); font-weight: 600; }
+
+.pattern-problem-info h2 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+
+.pattern-description {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.pattern-result {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pattern-result.correct { background: var(--green-dim); border: 1px solid var(--green); }
+.pattern-result.incorrect { background: var(--red-dim); border: 1px solid var(--red); }
+
+.pattern-result-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.pattern-result.correct .pattern-result-header { color: var(--green); }
+.pattern-result.incorrect .pattern-result-header { color: var(--red); }
+
+.pattern-result p { font-size: 13px; color: var(--text-secondary); }
+
+.pattern-options-label { font-size: 12px; color: var(--text-muted); margin-bottom: 10px; font-weight: 600; text-transform: uppercase; }
+
+.pattern-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+
+.pattern-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s;
+  background: transparent;
+}
+
+.pattern-btn:hover:not(:disabled) { border-color: var(--accent); color: var(--text-primary); }
+.pattern-btn.selected { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
+.pattern-btn.correct { border-color: var(--green); color: var(--green); background: var(--green-dim); }
+.pattern-btn.wrong { border-color: var(--red); color: var(--red); background: var(--red-dim); }
+.pattern-btn:disabled { cursor: default; }
+
+.pattern-stats-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.pattern-stats-grid { display: flex; flex-direction: column; gap: 10px; }
+
+.pattern-stat-row {
+  display: grid;
+  grid-template-columns: 160px 1fr 45px;
+  align-items: center;
+  gap: 12px;
+}
+
+.pattern-stat-name { font-size: 13px; }
+.pattern-stat-pct { font-size: 12px; font-weight: 600; color: var(--accent); text-align: right; }
+
+@media (max-width: 768px) {
+  .pattern-layout { grid-template-columns: 1fr !important; }
+  .pattern-grid { grid-template-columns: repeat(2, 1fr) !important; }
+  .pattern-stat-row { grid-template-columns: 120px 1fr 40px !important; }
+}

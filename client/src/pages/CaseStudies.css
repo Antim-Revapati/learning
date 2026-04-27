@@ -1,0 +1,40 @@
+.case-studies-page { max-width: 1000px; }
+.cs-intro { margin-bottom: 20px; }
+.cs-intro h3 { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+.cs-intro p { font-size: 13px; color: var(--text-secondary); line-height: 1.7; }
+
+.cs-filters { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
+.cs-filter-btn { padding: 6px 14px; border: 1px solid var(--border); border-radius: 20px; font-size: 13px; color: var(--text-secondary); background: transparent; cursor: pointer; transition: all 0.15s; }
+.cs-filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+.cs-filter-btn.active { background: var(--accent-dim); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+.cs-list { display: flex; flex-direction: column; gap: 12px; }
+
+.cs-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.cs-card:hover { border-color: var(--accent); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+
+.cs-card-header { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+.cs-company-badge { padding: 3px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+
+.cs-meta { display: flex; gap: 6px; align-items: center; }
+.cs-category { text-transform: capitalize; }
+
+.cs-title { font-size: 15px; font-weight: 600; line-height: 1.4; }
+.cs-desc { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
+
+.cs-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+@media (max-width: 768px) {
+  .cs-card-header { flex-wrap: wrap; }
+}

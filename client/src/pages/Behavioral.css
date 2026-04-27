@@ -1,0 +1,33 @@
+.behavioral-page { max-width: 900px; }
+.bq-stats { display: flex; align-items: center; }
+.bq-tip { margin-bottom: 20px; }
+.bq-tip h3 { font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+.bq-tip p { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
+.bq-filters { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
+.bq-filters select { min-width: 160px; }
+.bq-list { display: flex; flex-direction: column; gap: 20px; }
+.bq-category-title { font-size: 14px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+.bq-row { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; transition: border-color 0.15s; }
+.bq-row.answered { border-color: var(--green-dim); }
+.bq-row-header { display: flex; align-items: center; gap: 12px; padding: 14px 16px; cursor: pointer; transition: background 0.15s; }
+.bq-row-header:hover { background: var(--bg-hover); }
+.bq-status { flex-shrink: 0; }
+.bq-question { flex: 1; font-size: 14px; font-weight: 500; line-height: 1.4; }
+.bq-meta { display: flex; gap: 4px; flex-wrap: wrap; }
+.bq-expanded { padding: 0 16px 16px; border-top: 1px solid var(--border); padding-top: 16px; }
+
+/* STAR form */
+.star-form { display: flex; flex-direction: column; gap: 16px; }
+.star-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.star-header h3 { font-size: 14px; font-weight: 600; flex: 1; line-height: 1.4; }
+.star-fields { display: flex; flex-direction: column; gap: 12px; }
+.star-field { display: flex; flex-direction: column; gap: 6px; }
+.star-field label { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.5px; }
+.star-field textarea { width: 100%; resize: vertical; font-size: 13px; line-height: 1.6; }
+.star-actions { display: flex; justify-content: flex-end; gap: 8px; }
+
+/* Preview */
+.star-preview { display: flex; flex-direction: column; gap: 12px; }
+.star-preview-item { display: flex; flex-direction: column; gap: 4px; }
+.star-label { font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.5px; }
+.star-preview-item p { font-size: 13px; color: var(--text-secondary); line-height: 1.6; white-space: pre-wrap; }
